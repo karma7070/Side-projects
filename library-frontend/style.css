@@ -1,0 +1,235 @@
+/* =============================================
+   Base Reset & CSS Variables
+   ============================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary:        #2563eb;
+    --primary-hover:  #1d4ed8;
+    --danger:         #dc2626;
+    --danger-hover:   #b91c1c;
+    --secondary:      #6b7280;
+    --secondary-hover:#4b5563;
+    --success-bg:     #d1fae5;
+    --success-text:   #065f46;
+    --error-bg:       #fee2e2;
+    --error-text:     #991b1b;
+    --bg:             #f3f4f6;
+    --card-bg:        #ffffff;
+    --border:         #e5e7eb;
+    --text:           #111827;
+    --text-muted:     #6b7280;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* =============================================
+   Header
+   ============================================= */
+header {
+    background-color: var(--primary);
+    color: white;
+    padding: 20px 32px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* =============================================
+   Main Layout
+   ============================================= */
+main {
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* =============================================
+   Cards
+   ============================================= */
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.card h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* =============================================
+   Form
+   ============================================= */
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--primary);
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+/* =============================================
+   Buttons
+   ============================================= */
+button {
+    padding: 9px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: var(--primary);
+    color: white;
+    transition: background-color 0.2s;
+}
+
+button:hover       { background-color: var(--primary-hover); }
+button.secondary   { background-color: var(--secondary); }
+button.secondary:hover { background-color: var(--secondary-hover); }
+
+button.edit-btn {
+    background-color: #f59e0b;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+}
+button.edit-btn:hover { background-color: #d97706; }
+
+button.delete-btn {
+    background-color: var(--danger);
+    padding: 5px 12px;
+    font-size: 0.8rem;
+}
+button.delete-btn:hover { background-color: var(--danger-hover); }
+
+/* =============================================
+   Search Row
+   ============================================= */
+.search-row {
+    display: flex;
+    gap: 10px;
+}
+
+.search-row input {
+    flex: 1;
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-row input:focus {
+    border-color: var(--primary);
+}
+
+/* =============================================
+   Table
+   ============================================= */
+.table-wrapper { overflow-x: auto; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+thead { background-color: var(--bg); }
+
+th, td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+tbody tr:hover { background-color: #f9fafb; }
+
+.actions-cell {
+    display: flex;
+    gap: 8px;
+}
+
+/* =============================================
+   Messages
+   ============================================= */
+.message {
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    margin-bottom: 14px;
+}
+
+.message.success {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+}
+
+.message.error {
+    background-color: var(--error-bg);
+    color: var(--error-text);
+}
+
+/* =============================================
+   Footer
+   ============================================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+}
+#no-books-msg {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 24px 0;
+    font-size: 0.9rem;
+}
